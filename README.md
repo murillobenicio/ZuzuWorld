@@ -1,24 +1,25 @@
-# 💜 Zuzu World
+# Zuzu World
 
-A romantic web project created to celebrate a special relationship through memories, photos, videos, and heartfelt messages.
+Presente digital que conta uma história pessoal por meio de fotografias, vídeos, música e textos. A página foi criada para ser explorada tanto no celular quanto no computador.
 
-The website features:
+## Funcionalidades
 
-- 🎥 Video background hero section
-- 📸 Interactive photo gallery
-- 💌 Personalized memory cards
-- 🎵 Background music
-- 💜 Romantic scrapbook-inspired design
-- 📱 Responsive layout for desktop and mobile devices
+- Galeria interativa com cartões de lembranças.
+- Abertura em vídeo, trilha sonora e transições entre seções.
+- Layout responsivo para telas de diferentes tamanhos.
 
-This project was built with pure HTML, CSS, and JavaScript as a unique digital gift and keepsake.
+## Tecnologias
 
-## Technologies
+HTML, CSS e JavaScript. A página carrega as mídias a partir das pastas do projeto.
 
-- HTML5
-- CSS3
-- JavaScript
+## Como executar
 
-## Purpose
+Com Git e Python 3 instalados, execute:
 
-To transform shared memories into an immersive and emotional digital experience, combining storytelling, visuals, and music in a single webpage.
+```bash
+git clone https://github.com/murillobenicio/ZuzuWorld.git
+cd ZuzuWorld
+python3 -m http.server 8000
+```
+
+Abra [localhost:8000](http://localhost:8000) no navegador. Mantenha o servidor em execução enquanto visualiza o site.
