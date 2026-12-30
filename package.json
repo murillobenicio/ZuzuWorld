@@ -1,0 +1,7 @@
+{
+  "name": "zuzuworld",
+  "private": true,
+  "scripts": {
+    "dev": "npx --yes serve@14 . --listen tcp://127.0.0.1:8000 --no-clipboard"
+  }
+}
